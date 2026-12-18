@@ -1,0 +1,28 @@
+Shared across all platforms
+
+Typography: title (24/32), section (16/24), body (15/24), meta (13/18) and label (15/20)
+Wordmark ("Quiet Ledger")
+Primary button (filled ink-blue, used for "New entry" on Home)
+Outlined button with a leading provider icon (Google and GitHub sign-in)
+Tertiary text button ("Sign out")
+Inline alert (a hairline-bounded line with an icon, for sign-in failed)
+Ruled list: single-line rows (title and date), plus the empty-state text block
+Segmented text control (System, Light, Dark)
+Line icon (18px, 1.5px stroke)
+Hairline divider
+
+Web
+
+208px text-only sidebar nav (Home, Settings, with an active state)
+Page shell with a left-aligned 640px content column
+Centred 320px sign-in column
+Focus ring (2px ink-blue)
+
+Electron
+
+Everything in Web, plus the 32px empty drag-region strip on sign-in
+
+Mobile
+
+Flat bottom tab bar (Home and Settings, icon and label, active item in ink-blue)
+48px sizing variants of the buttons and rows (list rows are 56px on mobile versus 52px on web)
